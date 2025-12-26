@@ -37,14 +37,14 @@ export default function ConsumerDashboard({
   const productImages = {
     wheat: "https://images.unsplash.com/photo-1598514982627-4c19b201e179",
     rice: "https://images.unsplash.com/photo-1603899122478-9b87c0f205b3",
-    potato: "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2",
-    tomato: "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce",
+    potato: "https://images.unsplash.com/photo-1598514982627-4c19b201e179",
+    tomato: "https://images.unsplash.com/photo-1598514982627-4c19b201e179",
     onion: "https://images.unsplash.com/photo-1601004890707-44aa0986e8c0",
     milk: "https://images.unsplash.com/photo-1580910051074-7afc5a50b8d3",
     sugarcane: "https://images.unsplash.com/photo-1600611146765-8156045dcca5",
     corn: "https://images.unsplash.com/photo-1506801310323-534be5e7f325",
     cotton: "https://images.unsplash.com/photo-1607083200813-5816240e0eaa",
-    vegetables: "https://images.unsplash.com/photo-1542838132-92c53300491e",
+    vegetables: "https://images.unsplash.com/photo-1598514982627-4c19b201e179",
     fruits: "https://images.unsplash.com/photo-1542834849-5303b953d6a4",
     spices: "https://images.unsplash.com/photo-1615486640180-bd5cb07f461e",
   };
@@ -227,3 +227,4 @@ export default function ConsumerDashboard({
     </div>
   );
 }
+
